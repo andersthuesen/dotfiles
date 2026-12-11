@@ -1,0 +1,7 @@
+{
+  "lastChangelogVersion": "1.6.0",
+  "deviceId": "9902f273-5df2-4288-86d8-11fe9ad30ace",
+  "defaultProvider": "openai",
+  "defaultModel": "gpt-6.2-sol",
+  "hideThinkingBlock": true
+}
