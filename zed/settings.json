@@ -1,0 +1,239 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run the `open default settings` command
+// from the command palette or from `Zed` application menu.
+{
+    "proxy": "",
+    "cli_default_open_behavior": "existing_window",
+    "icon_theme": {
+        "mode": "dark",
+        "light": "Zed (Default)",
+        "dark": "Zed (Default)"
+    },
+    "outline_panel": {
+        "dock": "right"
+    },
+    "collaboration_panel": {
+        "dock": "right"
+    },
+    "git_panel": {
+        "dock": "right"
+    },
+    "edit_predictions": {
+        "provider": "zed"
+    },
+    "agent_servers": {
+        "pi-acp": {
+            "type": "registry"
+        },
+        "codex-acp": {
+            "default_config_options": {
+                "collaboration_mode": "default",
+                "fast-mode": true,
+                "mode": "agent-full-access"
+            },
+            "type": "registry"
+        },
+        "claude-acp": {
+            "type": "registry"
+        },
+        "opencode": {
+            "type": "registry"
+        }
+    },
+    "colorize_brackets": true,
+    "ssh_connections": [
+        {
+            "host": "ec2-16-170-158-161.eu-north-1.compute.amazonaws.com",
+            "args": [],
+            "projects": [
+                {
+                    "paths": [
+                        "/dcai/users/thuand/duplexio"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/anders/repos/kythera"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/ec2-user/kythera"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/root/duplexio"
+                    ]
+                }
+            ]
+        },
+        {
+            "host": "103.177.249.208",
+            "args": [],
+            "projects": [
+                {
+                    "paths": [
+                        "/root/tinygrad"
+                    ]
+                }
+            ]
+        },
+        {
+            "host": "pc",
+            "args": [],
+            "projects": [
+                {
+                    "paths": [
+                        "/home/anders/.codex/worktrees/82af/duplexio"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/anders/repos/duplexio"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/anders/repos/flash-linear-attention"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/anders/repos/hnet-impl"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/anders/repos/kythera"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/anders/repos/tinygrad"
+                    ]
+                }
+            ]
+        },
+        {
+            "host": "a100",
+            "args": [],
+            "projects": []
+        },
+        {
+            "host": "gefion1",
+            "args": [],
+            "projects": [
+                {
+                    "paths": [
+                        "/dcai/users/thuand/duplexio"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/dcai/users/thuand/duplexio-clean-data"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/dcai/users/thuand/vllm-omni"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/dcai/users/thuand/vllm-omni-opd"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/dcai/users/thuand/vllm-omni-upstream"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/var/tmp/codex-home-thuand/worktrees/c2fa/duplexio"
+                    ]
+                }
+            ]
+        }
+    ],
+    "formatter": "language_server",
+    "jupyter": {
+        "kernel_selections": {
+            "python3": ".venv/bin/python3"
+        }
+    },
+    "base_keymap": "VSCode",
+    "show_edit_predictions": true,
+    "vim_mode": true,
+    "auto_update": true,
+    "tab_size": 4,
+    "hard_tabs": false,
+    "theme": {
+        "mode": "dark",
+        "light": "Ayu Light",
+        "dark": "GitHub Dark"
+    },
+    "ui_font_family": "SF Pro",
+    "buffer_font_family": "Liga SFMono Nerd Font",
+    "buffer_font_size": 12.0,
+    "ui_font_size": 15.0,
+    "format_on_save": "on",
+    "project_panel": {
+        "dock": "right",
+        "auto_fold_dirs": false,
+        "indent_guides": {
+            "show": "never"
+        }
+    },
+    "terminal": {
+        "font_family": "Liga SFMono Nerd Font",
+        "detect_venv": {
+            "on": {
+                "activate_script": "fish"
+            }
+        }
+    },
+    "languages": {
+        "Markdown": {
+            "show_edit_predictions": false
+        },
+        "Python": {
+            "show_edit_predictions": true,
+            "language_servers": [
+                "ruff",
+                "ty",
+                "!basedpyright"
+            ],
+            "format_on_save": "on",
+            "formatter": [
+                {
+                    "language_server": {
+                        "name": "ruff"
+                    }
+                }
+            ]
+        }
+    },
+    "agent": {
+        "tool_permissions": {
+            "default": "allow"
+        },
+        "dock": "left",
+        "default_profile": "write",
+        "default_model": {
+            "provider": "openai",
+            "model": "gpt-5.2"
+        },
+        "inline_assistant_model": {
+            "provider": "openai-subscribed",
+            "model": "gpt-5.6-luna"
+        },
+        "model_parameters": []
+    }
+}
